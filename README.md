@@ -295,7 +295,7 @@ The four toolkits were rebuilt natively from four self-hosted open-source sites,
 
 ## Credits
 
-- The tool lists and ideas come from these open-source projects: [IT-Tools](https://github.com/CorentinTh/it-tools) (GPL-3.0), [CyberChef](https://github.com/gchq/CyberChef) (Apache-2.0), [Web-Check](https://github.com/Lissy93/web-check) (MIT) and [Networking Toolbox](https://github.com/Lissy93/networking-toolbox) (MIT).
+- The tool lists and ideas come from these open-source projects: [IT-Tools](https://github.com/CorentinTh/it-tools) (GPL-3.0), [CyberChef](https://github.com/gchq/CyberChef) (Apache-2.0),
 - Static analysis by [REA](https://github.com/morluto/rea) (MIT).
 - Fonts: [Inter](https://rsms.me/inter/) and [JetBrains Mono](https://www.jetbrains.com/lp/mono/), both under the SIL Open Font License 1.1.
 - Sister site: [Forensics Atlas](https://forensics.sajinshivdas.online/), which shares the same design.
