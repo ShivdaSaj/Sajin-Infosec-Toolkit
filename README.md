@@ -275,15 +275,6 @@ Every view has its own address:
 
 ---
 
-## How the catalog was built
-
-The four toolkits were rebuilt natively from four self-hosted open-source sites, after static analysis with [REA](https://github.com/morluto/rea):
-
-1. Each site was mirrored over HTTPS.
-2. REA's `analyze-javascript-application` ran statically on each mirror. None of the target code was executed.
-3. Each site's tool list was read from its own registry: IT-Tools' tool definitions, CyberChef's categories and operation config, Web-Check's job registry and Networking Toolbox's navigation data.
-4. Tools were then reimplemented natively. Only tools that could be rebuilt without large external libraries, datasets or API keys are published: 700 tools in all.
-
 | Toolkit | Rebuilt from | Tools |
 |---|---|---:|
 | IT Toolkit | IT-Tools | 76 |
