@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="brand/logo-3d.webp" alt="The Infosec Tools shield logo in 3D: a solid shield that sways as light sweeps across it, and the same shield inside two orbiting rings" width="560">
+</p>
+
 # Infosec Tools
 
 **700 security and engineering tools in one workbench**: IT utilities, CyberChef operations, website reconnaissance and network engineering. 621 tools run entirely in your browser; 79 live checks run from the server.
@@ -11,6 +15,7 @@
 ## Contents
 
 - [At a glance](#at-a-glance)
+- [The homepage](#the-homepage)
 - [The four toolkits](#the-four-toolkits)
 - [Finding tools](#finding-tools)
 - [Running a tool](#running-a-tool)
@@ -18,11 +23,12 @@
 - [Recipe builder](#recipe-builder)
 - [Saved tools](#saved-tools)
 - [Submit a tool](#submit-a-tool)
-- [Themes and mobile](#themes-and-mobile)
+- [Look, themes and mobile](#look-themes-and-mobile)
+- [The 3D logo](#the-3d-logo)
 - [Keyboard shortcuts](#keyboard-shortcuts)
 - [Links you can share](#links-you-can-share)
 - [Privacy and security](#privacy-and-security)
-- [How the catalog was built](#how-the-catalog-was-built)
+- [Fast to load](#fast-to-load)
 - [Credits](#credits)
 
 ---
@@ -38,6 +44,33 @@
 | **Live server checks** | 79: DNS, TLS, HTTP, mail, RDAP, BGP and more |
 | **Account needed** | None |
 | **Works on** | Desktop and mobile, in dark and light themes |
+| **Homepage download** | About 200 KB; tool code loads only when you open a tool |
+
+---
+
+## The homepage
+
+The homepage is built so you can get to a tool, or get an answer, without scrolling.
+
+- **Search as you type.** The big search box lists the six best-matching tools as you type, with their toolkit, category and where they run. Use <kbd>↑</kbd> <kbd>↓</kbd> to pick one and <kbd>Enter</kbd> to open it; with no match, <kbd>Enter</kbd> searches every description and keyword. Popular categories sit just below.
+
+  ![Search results as you type on the homepage](docs/screenshots/home-search.webp)
+
+- **Try it now.** Type anything in the try-it box and see it as Base64, SHA-256, URL-encoded and ROT13 instantly. It all runs in your browser, so nothing you type leaves the page. The arrow next to each result opens the full tool.
+
+  ![Try it now box](docs/screenshots/home-try-it.webp)
+
+- **The numbers.** Tools, toolkits, categories and live checks, in a strip under the try-it box.
+- **Four toolkits.** One card per toolkit with its biggest categories and a button to open it.
+- **Browse by category.** All 40 categories in one block with a tab per toolkit. Click a tab, or use <kbd>←</kbd> <kbd>→</kbd>, to switch toolkit. Each card shows the category's size, how many tools run in the browser or live, and a ★ when it holds recommended tools.
+
+  ![Browse by category](docs/screenshots/home-categories.webp)
+
+- **How it works.** A six-step guide (Find, Input, Run local, Run live, Chain, Save). Each step links to the places to start.
+
+  ![How it works](docs/screenshots/home-how-it-works.webp)
+
+- **Recommended tools.** Good places to start, collected at the bottom of the page.
 
 ---
 
@@ -123,7 +156,7 @@ Subnetting, CIDR, IPv6, DNS, DHCP and live network diagnostics.
 
 There are several ways to get to a tool:
 
-- **Search from the home page.** Type in the hero search box (try "base64", "subnet", "TLS" or "JWT") or click one of the popular categories under it.
+- **Search from the homepage.** Type in the big search box (try "base64", "subnet", "TLS" or "JWT") and pick a tool from the results as you type. See [The homepage](#the-homepage).
 - **Command palette.** Press <kbd>Ctrl</kbd>+<kbd>K</kbd> (or <kbd>/</kbd>) anywhere. It searches tool names, descriptions, keywords, categories and toolkits as you type, highlights the matches, and shows your recently used tools when the box is empty.
 
   ![Search palette](docs/screenshots/search-palette.webp)
@@ -132,13 +165,7 @@ There are several ways to get to a tool:
 
   ![Explore page](docs/screenshots/explore.webp)
 
-- **Home page.** Each toolkit has its own section of category cards, with a bar showing its size, a count of browser and live tools, and a ★ when it contains recommended tools. Recommended tools are also collected at the bottom of the home page.
-
-  ![Category cards on the home page](docs/screenshots/home-categories.webp)
-
-- **How it works.** A six-step guide on the home page (Find, Input, Run local, Run live, Chain, Save). Each step links to the places to start.
-
-  ![How it works](docs/screenshots/home-how-it-works.webp)
+- **Browse by category.** The homepage's category block has a tab for each toolkit; every toolkit page also shows all its categories.
 
 ---
 
@@ -211,7 +238,9 @@ If the URL is already on the site, the form says so and links to it. After you s
 
 ---
 
-## Themes and mobile
+## Look, themes and mobile
+
+In the dark theme, the large tiles (the numbers, toolkit cards and page banners) are frosted glass lit softly from one corner in their toolkit's colour, while the long lists of tool and category cards are solid, so pages with hundreds of cards stay quick and easy to read. A fine grain on every surface adds depth without clutter, and in the dark themes even the smallest text meets the WCAG 4.5:1 contrast minimum.
 
 Switch between the dark and light theme with the moon/sun button in the top bar. Your choice is remembered.
 
@@ -233,15 +262,49 @@ The footer on every page links to the main sections, **Submit a tool** and relat
 
 ---
 
+## The 3D logo
+
+The shield in the top bar and above the homepage search is the Infosec Tools logo in 3D. The header uses the **forged** version: a solid shield with real thickness that catches a light sweep and tilts towards your pointer. The homepage uses the **orbit** version, with two rings circling the shield.
+
+<p align="center">
+  <img src="brand/logo-3d.webp" alt="The forged and orbit 3D logos, animated" width="560">
+</p>
+
+It is built with CSS 3D transforms from the original logo artwork: no 3D library, about 6 KB. It pauses when it is off screen and stays still if your device asks for reduced motion.
+
+The files are in [`brand/`](brand/):
+
+| File | What it is |
+|---|---|
+| [`logo.svg`](brand/logo.svg) | The flat logo (also the site's favicon) |
+| [`logo-3d.webp`](brand/logo-3d.webp) | The animation above |
+| [`logo3d.js`](brand/logo3d.js) and [`logo3d.css`](brand/logo3d.css) | The 3D logo itself, with three versions: `forged`, `glass` and `orbit` |
+
+To use it in a page, link the stylesheet, define the `--accent`, `--accent-2`, `--accent-3`, `--surface-solid` and `--bg` colours, and mount it into an empty element:
+
+```html
+<link rel="stylesheet" href="logo3d.css">
+<div id="logo"></div>
+<script type="module">
+  import { mountLogo3d } from "./logo3d.js";
+  mountLogo3d(document.getElementById("logo"), { variant: "forged", size: 220 });
+</script>
+```
+
+Options: `variant` (`forged`, `glass` or `orbit`), `size` in pixels, `idle: false` to stop the idle motion, and `tilt: false` to stop the pointer tilt.
+
+---
+
 ## Keyboard shortcuts
 
 | Keys | Action |
 |---|---|
 | <kbd>Ctrl</kbd>+<kbd>K</kbd> or <kbd>⌘</kbd>+<kbd>K</kbd> | Open or close the search palette |
 | <kbd>/</kbd> | Open the search palette (when you aren't typing in a field) |
-| <kbd>↑</kbd> <kbd>↓</kbd> | Move through search results |
+| <kbd>↑</kbd> <kbd>↓</kbd> | Move through search results (in the palette and in the homepage search) |
 | <kbd>Enter</kbd> | Open the selected result, or the focused tool card |
-| <kbd>Esc</kbd> | Close the palette, the tool drawer or the submit form |
+| <kbd>←</kbd> <kbd>→</kbd> | Switch toolkit in the homepage's category tabs |
+| <kbd>Esc</kbd> | Close the palette, the tool drawer or the submit form; clear the homepage search |
 
 ---
 
@@ -272,6 +335,15 @@ Every view has its own address:
 - **No tracking and no third parties.** The site loads nothing from other domains: fonts, icons and scripts are all served by the site itself, under a strict Content Security Policy.
 - **Your data stays in your browser.** Saved tools, recent tools, your recipe and your theme are kept in your browser's local storage.
 - **Submissions.** A submission's optional email is used only to ask about that submission and is never published.
+
+---
+
+## Fast to load
+
+- **Small first visit.** The homepage downloads about 200 KB. Everything is compressed, and the code for the 700 tools loads only when you open a tool or the recipe builder, or start heading for one.
+- **Quicker repeat visits.** The tool catalog is checked, not downloaded again, when it hasn't changed.
+- **Easy on your device.** The moving background pauses after a few seconds without interaction and the 3D logo pauses when off screen. If your device asks for reduced motion, nothing moves.
+- **Nothing hidden.** Every section is there when the page loads; nothing waits to be scrolled into view.
 
 ---
 
