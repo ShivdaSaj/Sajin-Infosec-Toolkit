@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="brand/logo-3d.webp" alt="The Infosec Tools shield logo in 3D: a solid shield that sways as light sweeps across it, and the same shield inside two orbiting rings" width="560">
+  <img src="brand/logo-3d.webp" alt="The Infosec Tools shield logo in 3D, floating inside two orbiting rings" width="320">
 </p>
 
 # Infosec Tools
@@ -266,18 +266,14 @@ The footer on every page links to the main sections, **Submit a tool** and relat
 
 The shield in the top bar and above the homepage search is the Infosec Tools logo in 3D. The header uses the **forged** version: a solid shield with real thickness that catches a light sweep and tilts towards your pointer. The homepage uses the **orbit** version, with two rings circling the shield.
 
-<p align="center">
-  <img src="brand/logo-3d.webp" alt="The forged and orbit 3D logos, animated" width="560">
-</p>
-
-It is built with CSS 3D transforms from the original logo artwork: no 3D library, about 6 KB. It pauses when it is off screen and stays still if your device asks for reduced motion.
+The animation at the top of this page is the orbit version. It is built with CSS 3D transforms from the original logo artwork: no 3D library, about 6 KB. It pauses when it is off screen and stays still if your device asks for reduced motion.
 
 The files are in [`brand/`](brand/):
 
 | File | What it is |
 |---|---|
 | [`logo.svg`](brand/logo.svg) | The flat logo (also the site's favicon) |
-| [`logo-3d.webp`](brand/logo-3d.webp) | The animation above |
+| [`logo-3d.webp`](brand/logo-3d.webp) | The orbit animation at the top of this page (transparent background) |
 | [`logo3d.js`](brand/logo3d.js) and [`logo3d.css`](brand/logo3d.css) | The 3D logo itself, with three versions: `forged`, `glass` and `orbit` |
 
 To use it in a page, link the stylesheet, define the `--accent`, `--accent-2`, `--accent-3`, `--surface-solid` and `--bg` colours, and mount it into an empty element:
