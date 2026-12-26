@@ -240,7 +240,7 @@ If the URL is already on the site, the form says so and links to it. After you s
 
 ## Look, themes and mobile
 
-In the dark theme, the large tiles (the numbers, toolkit cards and page banners) are frosted glass lit softly from one corner in their toolkit's colour, while the long lists of tool and category cards are solid, so pages with hundreds of cards stay quick and easy to read. A fine grain on every surface adds depth without clutter, and in the dark themes even the smallest text meets the WCAG 4.5:1 contrast minimum.
+In the dark theme, the large tiles (the numbers, toolkit cards and page banners) are frosted glass lit softly from one corner in their toolkit's colour, while the long lists of tool and category cards are solid, so pages with hundreds of cards stay quick and easy to read. A fine grain on every surface adds depth without clutter, and in every theme even the smallest text meets the WCAG 4.5:1 contrast minimum.
 
 Switch between the dark and light theme with the moon/sun button in the top bar. Your choice is remembered.
 
